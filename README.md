@@ -20,7 +20,7 @@ Double-click `index.html` or drag it into Chrome, Safari, or Firefox.
 - Devil-Dog campaign case study
 - Picture Viewer-style photography galleries
 - Commercial eyewear portfolio viewer
-- About in Notepad and résumé in WordPad
+- About in Notepad
 - My Computer, Internet Explorer, Contact, Paint, Solitaire, and Merlin Recycle Bin Easter egg
 - Responsive mobile layout
 
